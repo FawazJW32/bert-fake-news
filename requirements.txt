@@ -1,0 +1,8 @@
+transformers>=4.43
+datasets>=2.20
+accelerate
+evaluate
+scikit-learn
+pandas
+torch
+streamlit
